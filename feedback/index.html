@@ -26,7 +26,6 @@
     integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
     crossorigin="anonymous"></script>
   <script>
-
     $(function () {
       $('[data-toggle="popover"]').popover()
     })
@@ -34,6 +33,10 @@
     $('.popover-dismiss').popover({
       trigger: 'focus'
     })
+
+    $(document).ready(function () {
+      $('#noticeModal').modal('show');
+    });
   </script>
 
   <style>
@@ -157,23 +160,6 @@
         <li class="nav-item">
           <a class="nav-link" href="https://vu.edu.au/alumni">Alumni</a>
         </li>
-        <!-- Dropdown and disabled links
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                      Dropdown
-                    </a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <a class="dropdown-item" href="#">Action</a>
-                      <a class="dropdown-item" href="#">Another action</a>
-                      <div class="dropdown-divider"></div>
-                      <a class="dropdown-item" href="#">Something else here</a>
-                    </div>
-                  </li>
-
-                  <li class="nav-item">
-                    <a class="nav-link disabled" href="#">Disabled</a>
-                  </li>
-                -->
       </ul>
 
       <form class="form-inline my-2 my-lg-0">
@@ -192,14 +178,10 @@
               href="https://login.vu.edu.au/cas/login?service=https%3A%2F%2Fidpweb1.vu.edu.au%2Fidp%2FAuthn%2FExtCas%3Fconversation%3De2s1&entityId=urn%3Aprod%3Avu%3AMelbourneMyVU">Login&nbsp;
               <i class="fas fa-lock"></i></a>
           </li>
-
         </ul>
-
-
       </form>
       <span class="span2"></span>
     </div>
-
   </nav>
 
   <div class="bannerspace">
@@ -207,13 +189,12 @@
     <div class="row sub-nav">
       <div class="col-lg sub-nav">
         <a class="nav-link-one" data-toggle="tooltip" data-placement="bottom"
-          title="Only for tutors approved by the VUS LSU."
-          href="/vusydneytutors/register/">Tutor Sign Up <i
+          title="Only for tutors approved by the VUS LSU." href="/vusydneytutors/register/">Tutor Sign Up <i
             class="fas fa-chevron-circle-down"></i> </a>
 
         <a class="nav-link-one" data-toggle="tooltip" data-placement="bottom"
-          title="We'd love to hear from you. Help us improve!"
-          href="/vusydneytutors/feedback/">Feedback <i class="fas fa-comment-alt"></i></a>
+          title="We'd love to hear from you. Help us improve!" href="/vusydneytutors/feedback/">Feedback <i
+            class="fas fa-comment-alt"></i></a>
 
         <a class="nav-link-one" data-toggle="tooltip" data-placement="bottom" title="Login for LSU team members."
           href="#">LSU Login <i class="fas fa-chevron-circle-right"></i></a>
@@ -229,14 +210,11 @@
 
     </div>
     <div class="content">
-
       <div id="loader"></div>
       <div style="display:none;" id="myDiv" class="animate-bottom">
-
         <iframe
           src="https://docs.google.com/forms/d/e/1FAIpQLScZ13KJ1Bgcn-Lvz_iXE66kk_0s-28GO8dw1Sjmt5xILChhIQ/viewform?embedded=true"
           width="640" height="953" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
-
         <br>
         <!--- footer -->
       </div>
@@ -247,7 +225,6 @@
     <a href="https://www.vu.edu.au/about-us/vision-mission/acknowledgement-of-country">
       <h5>Acknowledgement of country</h5>
     </a>
-
     <p class="ackfoot"> Victoria University acknowledges, recognises and respects the Elders, families and forebears of
       the Gadigal and Guring-gai people of the Eora Nation who are the traditional owners of University land.
     </p>
@@ -264,7 +241,6 @@
           <a href="https://www.vu.edu.au/study-at-vu/information-for/career-practitioners-teachers">Career practitioners
             and teachers</a><br />
         </p>
-
       </div>
       <div class="col">
         <p>
@@ -283,7 +259,6 @@
           <a href="https://www.vu.edu.au/staff">Staff</a><br />
           <a href="https://www.vu.edu.au/researchers">Researchers</a><br />
           <a herf="https://www.vu.edu.au/alumni"> Alumni</a><br />
-
         </p>
       </div>
       <div class="col">
@@ -324,11 +299,34 @@
         <p><i class="fab fa-twitter fa-2x"></i> <i class="fab fa-facebook-square fa-2x"></i> <i
             class="fab fa-youtube fa-2x"></i><br /> <i class="fab fa-instagram fa-2x"></i> <i
             class="fab fa-linkedin fa-2x"></i> </p>
-
       </div>
     </div>
     <br />
     <div class="credit"></div>
+  </div>
+
+  <!-- Notice Modal -->
+  <div class="modal fade" id="noticeModal" tabindex="-1" aria-labelledby="noticeModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="noticeModalLabel">Notice</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="alert alert-warning" role="alert" style="font-size: 1.1em;">
+            This project has been discontinued and is no longer maintained.
+            Please be aware that this website is <u>not affiliated with or related to Victoria University Sydney</u>
+            anymore.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-dismiss="modal">Understood</button>
+        </div>
+      </div>
+    </div>
   </div>
 </body>
 
